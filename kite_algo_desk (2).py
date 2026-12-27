@@ -1,3 +1,5 @@
+import storage_boot
+storage_boot.start()
 """
 KITE ALGO DESK PRO  -  F&O stock-option breakout desk for Zerodha Kite Connect
 Paper / Real  |  Auto / Manual  |  fully configurable  |  live dashboard
